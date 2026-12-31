@@ -1,6 +1,6 @@
 ## 📸 Dashboard Preview
 
-![Wellness Analytics Dashboard](1.png)
+![Wellness Analytics Dashboard](2.png)
 # 🌿 Wellness Analytics Dashboard
 
 An interactive wellness analytics dashboard built using Python, Streamlit, Pandas, and Plotly. It helps explore lifestyle and wellness data through interactive visualizations, key performance indicators, and simple data-driven insights.
